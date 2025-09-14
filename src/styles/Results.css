@@ -1,0 +1,41 @@
+.results-container {
+  background-color: #1c1c1c;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  color: #fff;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #444;
+  padding: 10px;
+  text-align: center;
+}
+
+.results-table th {
+  background-color: #2b2b2b;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.results-comb {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+}
+
+.results-summary {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #ccc;
+}
+
+.results-summary strong {
+  color: #fff;
+}
